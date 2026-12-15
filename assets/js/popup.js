@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", () => {
   /**
    * LANDER LOGIC (Redirect on both buttons)
    */
-  const landerRedirect = "https://dailyverse.online";
+  const landerRedirect = "https://orivexa.site/";
 
   document.getElementById("gn-yes").addEventListener("click", () => {
     window.location.href = landerRedirect;
